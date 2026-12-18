@@ -1,0 +1,2602 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>+200 Diagnósticos | Bicicleta, Patinete e Scooter Elétrica</title>
+  <meta name="description"
+    content="O sintoma diz qual é a peça, antes de você comprar. Mais de 200 diagnósticos de bicicleta, patinete e scooter elétrica, pelo sintoma, pelo código do display ou pelo equipamento.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --asphalt: #0d1217;
+      --asphalt-2: #141c24;
+      --panel: #1a242e;
+      --line: #2a3743;
+      --volt: #d4ff3b;
+      --volt-dark: #a9cf1c;
+      --cyan: #2ad4f0;
+      --cream: #f6f4ee;
+      --paper: #ffffff;
+      --ink: #11181f;
+      --muted: #5b6774;
+      --muted-dark: #9fb0bf;
+      --green: #15a34a;
+      --red: #e0413b;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(10, 20, 30, .10);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: Inter, system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Bricolage Grotesque", Inter, sans-serif;
+      line-height: 1.12;
+      letter-spacing: -.01em
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px
+    }
+
+    .narrow {
+      max-width: 760px
+    }
+
+    section {
+      padding: 72px 0
+    }
+
+    .center {
+      text-align: center
+    }
+
+    /* CTA */
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--volt);
+      color: #0b0f12;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .02em;
+      font-size: 15px;
+      padding: 18px 34px;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 6px 0 var(--volt-dark), 0 14px 30px rgba(212, 255, 59, .25);
+      transition: transform .15s, box-shadow .15s;
+      animation: pulse 2.4s infinite
+    }
+
+    .cta:hover {
+      transform: translateY(2px);
+      box-shadow: 0 4px 0 var(--volt-dark), 0 10px 24px rgba(212, 255, 59, .3)
+    }
+
+    .cta.small {
+      font-size: 12px;
+      padding: 12px 18px;
+      box-shadow: 0 4px 0 var(--volt-dark);
+      animation: none;
+      width: 100%
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        scale: 1
+      }
+
+      50% {
+        scale: 1.03
+      }
+    }
+
+    .microcopy {
+      font-size: 13px;
+      margin-top: 14px;
+      opacity: .8
+    }
+
+    /* HERO */
+    .hero {
+      background: radial-gradient(1200px 500px at 50% -10%, #1e3a44 0%, transparent 60%), linear-gradient(180deg, var(--asphalt) 0%, var(--asphalt-2) 100%);
+      color: #fff;
+      padding: 56px 0 60px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, .03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none
+    }
+
+    .hero .wrap {
+      position: relative;
+      z-index: 1
+    }
+
+    .eyebrow {
+      display: inline-block;
+      border: 1px solid rgba(212, 255, 59, .5);
+      color: var(--volt);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 50px);
+      max-width: 880px;
+      margin: 0 auto 18px
+    }
+
+    .hl {
+      background: var(--volt);
+      color: #0b0f12;
+      padding: 0 .18em;
+      border-radius: 6px;
+      white-space: nowrap
+    }
+
+    .hero .sub {
+      max-width: 640px;
+      margin: 0 auto 32px;
+      color: #cfd9e2;
+      font-size: 17px
+    }
+
+    .hero .sub strong {
+      color: #fff
+    }
+
+    .vsl {
+      width: 340px;
+      max-width: 88vw;
+      aspect-ratio: 9/16;
+      margin: 0 auto 32px;
+      border-radius: 22px;
+      border: 3px solid var(--volt);
+      background: linear-gradient(160deg, #22303c, #0b1015);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, .5), 0 0 0 8px rgba(212, 255, 59, .08)
+    }
+
+    .hero-mockup {
+      max-width: 560px;
+      margin: 8px auto 28px;
+      filter: drop-shadow(0 30px 50px rgba(0, 0, 0, .55))
+    }
+
+    .hero-mockup img {
+      width: 100%;
+      height: auto;
+      display: block
+    }
+
+    .vsl video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background: #0b1015;
+      display: block
+    }
+
+    .vsl .unmute {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: rgba(5, 8, 11, .35);
+      border: 0;
+      cursor: pointer;
+      color: #fff;
+      font-family: inherit
+    }
+
+    .vsl .unmute .bubble {
+      background: var(--red);
+      font-weight: 800;
+      font-size: 15px;
+      padding: 14px 22px;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+      animation: pulse 1.6s infinite;
+      line-height: 1.3
+    }
+
+    .vsl .unmute .bubble small {
+      display: block;
+      font-weight: 600;
+      font-size: 12px;
+      opacity: .9
+    }
+
+    .vsl.sound .unmute {
+      display: none
+    }
+
+    .vsl .vprog {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 5px;
+      background: rgba(255, 255, 255, .15);
+      z-index: 2
+    }
+
+    .vsl .vprog i {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: var(--volt)
+    }
+
+    .vsl .empty {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      gap: 10px;
+      color: #9fb0bf;
+      font-size: 13px
+    }
+
+    .vsl.no-video .empty {
+      display: flex
+    }
+
+    .vsl.no-video video,
+    .vsl.no-video .unmute,
+    .vsl.no-video .vprog {
+      display: none
+    }
+
+    .vsl .tag {
+      position: absolute;
+      top: 18px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: "Bricolage Grotesque";
+      font-weight: 800;
+      font-size: 20px;
+      text-transform: uppercase
+    }
+
+    .vsl .tag span {
+      color: var(--volt)
+    }
+
+    .vsl .play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      translate: -50% -50%;
+      background: var(--red);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      white-space: nowrap
+    }
+
+    .vsl .note {
+      position: absolute;
+      bottom: 18px;
+      left: 16px;
+      right: 16px;
+      text-align: center;
+      font-size: 11px;
+      color: #7f93a3
+    }
+
+    .vsl svg.bolt {
+      position: absolute;
+      right: -30px;
+      bottom: 60px;
+      width: 180px;
+      opacity: .07
+    }
+
+    .proof-line {
+      margin-top: 20px;
+      font-size: 13px;
+      color: #b8c6d2
+    }
+
+    .stars {
+      color: #ffc83d;
+      letter-spacing: 2px
+    }
+
+    /* PROBLEMA x SOLUÇÃO */
+    .duo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px
+    }
+
+    .card {
+      background: var(--paper);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow)
+    }
+
+    .card.pain {
+      border-top: 4px solid var(--red)
+    }
+
+    .card.fix {
+      border-top: 4px solid var(--volt-dark)
+    }
+
+    .card h3 {
+      font-size: 21px;
+      margin-bottom: 16px
+    }
+
+    .card p.lead {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 14px
+    }
+
+    .list {
+      list-style: none;
+      display: grid;
+      gap: 12px
+    }
+
+    .list li {
+      display: flex;
+      gap: 12px;
+      font-size: 15px;
+      color: #2b3640
+    }
+
+    .ico {
+      flex: 0 0 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 800;
+      margin-top: 1px
+    }
+
+    .ico.x {
+      background: #fde4e3;
+      color: var(--red)
+    }
+
+    .ico.ok {
+      background: #16351f;
+      color: var(--volt)
+    }
+
+    /* MÓDULOS */
+    .dark {
+      background: linear-gradient(180deg, var(--asphalt-2), var(--asphalt));
+      color: #fff
+    }
+
+    .section-title {
+      font-size: clamp(26px, 3.6vw, 38px);
+      margin-bottom: 12px
+    }
+
+    .section-sub {
+      color: var(--muted-dark);
+      max-width: 620px;
+      margin: 0 auto 40px
+    }
+
+    .light .section-sub {
+      color: var(--muted)
+    }
+
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px
+    }
+
+    .module {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      text-align: left
+    }
+
+    .module .n {
+      font-family: "Bricolage Grotesque";
+      font-weight: 800;
+      font-size: 30px;
+      color: var(--volt)
+    }
+
+    .module h3 {
+      font-size: 19px;
+      margin: 6px 0 8px
+    }
+
+    .module p {
+      color: var(--muted-dark);
+      font-size: 14.5px
+    }
+
+    /* VEJA POR DENTRO */
+    .inside {
+      background: #e9f0ee
+    }
+
+    .in-grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 920px;
+      margin: 0 auto
+    }
+
+    .in-phone {
+      position: relative;
+      width: 300px;
+      max-width: 80vw;
+      margin: 0 auto;
+      aspect-ratio: 1080/2400;
+      border-radius: 34px;
+      background: #0b0f12;
+      padding: 10px;
+      box-shadow: 0 30px 60px rgba(10, 20, 30, .35), inset 0 0 0 2px #2a3743
+    }
+
+    .in-phone video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 26px;
+      background: #0b0f12;
+      display: block
+    }
+
+    .in-live {
+      position: absolute;
+      left: 50%;
+      bottom: -34px;
+      translate: -50% 0;
+      white-space: nowrap;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted)
+    }
+
+    .in-live::first-letter {
+      color: var(--red)
+    }
+
+    .dark-eyebrow {
+      border-color: var(--volt-dark);
+      color: #3d5a00;
+      background: #f2ffd0
+    }
+
+    .in-text {
+      text-align: left
+    }
+
+    .in-lead {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 4px 0 20px
+    }
+
+    .in-text .list {
+      margin-bottom: 26px
+    }
+
+    @media (max-width:860px) {
+      .in-grid {
+        grid-template-columns: 1fr;
+        gap: 56px
+      }
+
+      .in-text {
+        text-align: center
+      }
+
+      .in-text .list {
+        text-align: left
+      }
+    }
+
+    /* DEPOIMENTOS */
+    .testis {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px
+    }
+
+    .testi {
+      background: var(--paper);
+      border-radius: var(--radius);
+      padding: 26px 22px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      position: relative
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      display: grid;
+      place-items: center;
+      background: var(--asphalt);
+      color: var(--volt);
+      font-family: "Bricolage Grotesque";
+      font-weight: 800;
+      font-size: 24px;
+      border: 3px solid var(--volt)
+    }
+
+    .testi blockquote {
+      font-style: italic;
+      color: #36424d;
+      font-size: 14.5px;
+      margin: 10px 0 14px
+    }
+
+    .testi cite {
+      font-style: normal;
+      font-weight: 700;
+      font-size: 13px
+    }
+
+    .placeholder {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 10px;
+      font-weight: 700;
+      background: #fff3c4;
+      color: #7a5b00;
+      padding: 3px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: .05em
+    }
+
+    /* PREÇOS */
+    .pricing {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 24px;
+      align-items: center;
+      max-width: 820px;
+      margin: 0 auto
+    }
+
+    .plan {
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 18px;
+      padding: 26px 22px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, .25)
+    }
+
+    .plan .label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted)
+    }
+
+    .plan h3 {
+      font-size: 20px;
+      margin: 10px 0 6px
+    }
+
+    .plan .desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 14px
+    }
+
+    .plan .price {
+      font-family: "Bricolage Grotesque";
+      font-weight: 800;
+      font-size: 38px;
+      color: var(--green);
+      margin: 8px 0 16px
+    }
+
+    .plan .mini {
+      list-style: none;
+      text-align: left;
+      font-size: 13.5px;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 18px
+    }
+
+    .plan .mini li::before {
+      content: "✓ ";
+      color: var(--green);
+      font-weight: 800
+    }
+
+    .plan .mini li.no {
+      color: #9aa6b1;
+      text-decoration: line-through
+    }
+
+    .plan .mini li.no::before {
+      content: "✕ ";
+      color: #c3cbd2
+    }
+
+    .plan.featured {
+      border: 3px solid var(--volt);
+      padding: 34px 28px;
+      position: relative;
+      transform: scale(1.02)
+    }
+
+    .badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      translate: -50% 0;
+      background: var(--asphalt);
+      color: var(--volt);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      white-space: nowrap
+    }
+
+    .plan.featured h3 {
+      font-size: 26px
+    }
+
+    .plan.featured .mini {
+      font-size: 14.5px;
+      gap: 10px
+    }
+
+    .plan.featured .mini li::before {
+      content: "";
+      display: inline-block;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--asphalt);
+      margin-right: 8px;
+      vertical-align: -4px;
+      box-shadow: inset 0 0 0 5px var(--asphalt), inset 0 0 0 9px var(--volt)
+    }
+
+    .bonus-tag {
+      display: inline-block;
+      background: #eaf7d0;
+      color: #3d5a00;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-right: 4px;
+      text-transform: uppercase
+    }
+
+    .old {
+      color: var(--muted);
+      font-size: 14px
+    }
+
+    .old s {
+      color: var(--red)
+    }
+
+    .plan.featured .price {
+      font-size: 52px;
+      margin: 2px 0 2px
+    }
+
+    .installments {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px
+    }
+
+    .secure {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 14px
+    }
+
+    .plan .cta {
+      width: 100%
+    }
+
+    /* GARANTIA */
+    .guarantee {
+      background: linear-gradient(120deg, #0a3b45, #0d5866);
+      color: #fff
+    }
+
+    .guarantee h2 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      margin-bottom: 34px
+    }
+
+    .g-box {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: left
+    }
+
+    .seal {
+      flex: 0 0 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #f4ff9a, var(--volt) 45%, var(--volt-dark));
+      color: var(--asphalt);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      box-shadow: 0 0 0 6px rgba(212, 255, 59, .25), 0 0 0 12px rgba(212, 255, 59, .1)
+    }
+
+    .seal b {
+      font-family: "Bricolage Grotesque";
+      font-size: 48px;
+      line-height: .9;
+      display: block
+    }
+
+    .seal small {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      display: block;
+      padding: 0 14px
+    }
+
+    .g-box h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+      color: var(--volt)
+    }
+
+    .g-box p {
+      color: #d3e8ec;
+      font-size: 15px
+    }
+
+    /* SEGURANÇA */
+    .safety {
+      background: #fff8e1;
+      border: 1px solid #f1d98a;
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 14.5px;
+      color: #5c4700;
+      text-align: left
+    }
+
+    .safety b {
+      display: block;
+      margin-bottom: 4px;
+      color: #3d2f00
+    }
+
+    /* AUTOR */
+    .author-sec {
+      background: #e9f0ee
+    }
+
+    .author {
+      display: flex;
+      gap: 26px;
+      align-items: center;
+      background: var(--paper);
+      padding: 28px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: left;
+      position: relative
+    }
+
+    .author .avatar {
+      width: 110px;
+      height: 110px;
+      flex: 0 0 110px;
+      margin: 0;
+      font-size: 34px
+    }
+
+    .author h3 {
+      font-size: 22px;
+      margin-bottom: 6px
+    }
+
+    .author-photo {
+      width: 150px;
+      height: 150px;
+      flex: 0 0 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--volt);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, .25)
+    }
+
+    .author .author-role {
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 14px;
+      margin: -2px 0 10px
+    }
+
+    .author p+p {
+      margin-top: 10px
+    }
+
+    .author p {
+      color: var(--muted);
+      font-size: 14.5px
+    }
+
+    /* FAQ */
+    .faq {
+      max-width: 720px;
+      margin: 0 auto 40px;
+      display: grid;
+      gap: 12px;
+      text-align: left
+    }
+
+    details {
+      background: var(--paper);
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(10, 20, 30, .06);
+      overflow: hidden
+    }
+
+    summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 18px 22px;
+      font-weight: 600;
+      font-size: 15px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px
+    }
+
+    summary::-webkit-details-marker {
+      display: none
+    }
+
+    summary::after {
+      content: "+";
+      color: var(--green);
+      font-weight: 800;
+      font-size: 20px;
+      line-height: 1
+    }
+
+    details[open] summary::after {
+      content: "–";
+      color: var(--red)
+    }
+
+    details p {
+      padding: 0 22px 18px;
+      color: var(--muted);
+      font-size: 14.5px
+    }
+
+    footer {
+      background: var(--asphalt);
+      color: #8496a6;
+      text-align: center;
+      font-size: 13px;
+      padding: 26px 20px
+    }
+
+    footer a {
+      color: #8496a6
+    }
+
+    /* ROLETA */
+    .rl-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 11, .86);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 16px;
+      overflow-y: auto
+    }
+
+    .rl-overlay.open {
+      display: flex;
+      animation: rlFade .25s ease
+    }
+
+    @keyframes rlFade {
+      from {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    .rl-box {
+      background: radial-gradient(600px 300px at 50% 0%, #24414b, transparent 70%), var(--asphalt);
+      border: 2px solid var(--volt);
+      border-radius: 22px;
+      max-width: 440px;
+      width: 100%;
+      padding: 28px 22px 24px;
+      text-align: center;
+      color: #fff;
+      position: relative;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, .6), 0 0 60px rgba(212, 255, 59, .15);
+      animation: rlPop .35s cubic-bezier(.2, 1.4, .4, 1)
+    }
+
+    @keyframes rlPop {
+      from {
+        transform: scale(.85)
+      }
+
+      to {
+        transform: scale(1)
+      }
+    }
+
+    .rl-close {
+      position: absolute;
+      top: 10px;
+      right: 14px;
+      background: none;
+      border: 0;
+      color: #8496a6;
+      font-size: 26px;
+      cursor: pointer;
+      line-height: 1
+    }
+
+    .rl-kicker {
+      color: var(--volt);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase
+    }
+
+    .rl-box h3 {
+      font-size: 26px;
+      margin: 8px 0 6px
+    }
+
+    .rl-box .rl-txt {
+      color: #b8c6d2;
+      font-size: 14.5px;
+      margin-bottom: 18px
+    }
+
+    .rl-stage {
+      position: relative;
+      width: 300px;
+      max-width: 78vw;
+      aspect-ratio: 1;
+      margin: 0 auto 20px
+    }
+
+    .rl-ring {
+      position: absolute;
+      inset: -12px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #3a4a57, #141c24);
+      box-shadow: inset 0 0 0 3px #0b0f12, 0 10px 30px rgba(0, 0, 0, .5)
+    }
+
+    .rl-bulb {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      margin: -5px 0 0 -5px;
+      border-radius: 50%;
+      background: #fff6b0;
+      box-shadow: 0 0 8px #ffe35a;
+      animation: rlBlink 1s infinite
+    }
+
+    .rl-bulb:nth-child(even) {
+      animation-delay: .5s
+    }
+
+    .spinning .rl-bulb {
+      animation-duration: .25s
+    }
+
+    @keyframes rlBlink {
+      50% {
+        background: #5d5a3c;
+        box-shadow: none
+      }
+    }
+
+    .rl-wheel {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      transition: transform 5.5s cubic-bezier(.12, .72, .08, 1)
+    }
+
+    .rl-wheel svg {
+      width: 100%;
+      height: 100%;
+      display: block
+    }
+
+    .rl-pointer {
+      position: absolute;
+      top: -22px;
+      left: 50%;
+      translate: -50% 0;
+      width: 0;
+      height: 0;
+      border-left: 16px solid transparent;
+      border-right: 16px solid transparent;
+      border-top: 34px solid var(--red);
+      filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .5));
+      z-index: 2
+    }
+
+    .rl-hub {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 62px;
+      height: 62px;
+      translate: -50% -50%;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #f4ff9a, var(--volt) 50%, var(--volt-dark));
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      box-shadow: 0 0 0 4px var(--asphalt), 0 4px 12px rgba(0, 0, 0, .5);
+      z-index: 2
+    }
+
+    .rl-btn {
+      width: 100%
+    }
+
+    .rl-btn[disabled] {
+      opacity: .6;
+      pointer-events: none;
+      animation: none
+    }
+
+    .rl-result {
+      display: none
+    }
+
+    .rl-box.won .rl-play,
+    .rl-box.won .rl-stage {
+      display: none
+    }
+
+    .rl-box.won .rl-result {
+      display: block;
+      animation: rlPop .4s cubic-bezier(.2, 1.4, .4, 1)
+    }
+
+    .rl-prize {
+      font-family: "Bricolage Grotesque", Inter, sans-serif;
+      font-weight: 800;
+      font-size: 54px;
+      line-height: 1;
+      color: var(--volt);
+      text-shadow: 0 0 30px rgba(212, 255, 59, .45);
+      margin: 6px 0 4px
+    }
+
+    .rl-compare {
+      background: #fff;
+      color: var(--ink);
+      border-radius: 14px;
+      padding: 16px;
+      margin: 16px 0 18px;
+      text-align: left;
+      display: grid;
+      gap: 10px
+    }
+
+    .rl-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px
+    }
+
+    .rl-row.best {
+      background: #f2ffd0;
+      border: 2px solid var(--volt-dark);
+      border-radius: 10px;
+      padding: 10px 12px
+    }
+
+    .rl-row b {
+      font-size: 15px
+    }
+
+    .rl-row .p {
+      font-family: "Bricolage Grotesque", Inter, sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      white-space: nowrap
+    }
+
+    .rl-row .p s {
+      font-size: 13px;
+      color: var(--red);
+      font-weight: 600;
+      margin-right: 6px
+    }
+
+    .rl-row .p.green {
+      color: var(--green)
+    }
+
+    .rl-diff {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center
+    }
+
+    .rl-decline {
+      display: inline-block;
+      margin-top: 14px;
+      color: #8496a6;
+      font-size: 13px;
+      text-decoration: underline
+    }
+
+    .rl-confetti {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1000
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      .rl-wheel {
+        transition-duration: 1.5s
+      }
+
+      .rl-bulb {
+        animation: none
+      }
+    }
+
+    /* BARRA FIXA / CRONÔMETRO */
+    body {
+      padding-top: 46px
+    }
+
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 900;
+      height: 46px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 0 12px;
+      background: linear-gradient(90deg, #b4231e, var(--red), #b4231e);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, .3)
+    }
+
+    .tb-clock {
+      font-family: "Bricolage Grotesque", Inter, sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      background: #0b0f12;
+      color: var(--volt);
+      padding: 2px 12px;
+      border-radius: 8px;
+      font-variant-numeric: tabular-nums;
+      min-width: 74px;
+      text-align: center
+    }
+
+    .topbar.urgent .tb-clock {
+      animation: tbBlink 1s infinite
+    }
+
+    @keyframes tbBlink {
+      50% {
+        color: #fff
+      }
+    }
+
+    .topbar.ended {
+      background: #2a3743
+    }
+
+    .topbar.ended .tb-clock {
+      display: none
+    }
+
+    @media (max-width:480px) {
+      .topbar {
+        font-size: 12px;
+        gap: 8px
+      }
+
+      .tb-clock {
+        font-size: 17px;
+        min-width: 64px
+      }
+    }
+
+    /* POP-UP DE SAÍDA */
+    .ex-prize {
+      font-family: "Bricolage Grotesque", Inter, sans-serif;
+      font-weight: 800;
+      font-size: 64px;
+      line-height: 1;
+      color: var(--volt);
+      text-shadow: 0 0 30px rgba(212, 255, 59, .45);
+      margin: 10px 0 2px
+    }
+
+    .ex-price {
+      background: #fff;
+      color: var(--ink);
+      border-radius: 14px;
+      padding: 16px;
+      margin: 16px 0 18px
+    }
+
+    .ex-price s {
+      color: var(--red);
+      font-size: 15px;
+      margin-right: 8px
+    }
+
+    .ex-price b {
+      font-family: "Bricolage Grotesque", Inter, sans-serif;
+      font-size: 34px;
+      color: var(--green)
+    }
+
+    .ex-price small {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 4px
+    }
+
+    .ex-timer {
+      font-size: 13px;
+      color: #ffb4b0;
+      margin-top: 10px
+    }
+
+    .ex-timer b {
+      color: #fff;
+      font-variant-numeric: tabular-nums
+    }
+
+    /* NOTIFICAÇÕES DE COMPRA */
+    .nt {
+      position: fixed;
+      left: 16px;
+      bottom: 16px;
+      z-index: 950;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      background: #fff;
+      color: var(--ink);
+      border-radius: 14px;
+      padding: 12px 16px 12px 12px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, .28);
+      max-width: 320px;
+      border-left: 4px solid var(--green);
+      transform: translateY(140%);
+      opacity: 0;
+      transition: transform .45s cubic-bezier(.2, 1.2, .4, 1), opacity .3s
+    }
+
+    .nt.show {
+      transform: translateY(0);
+      opacity: 1
+    }
+
+    .nt-ico {
+      flex: 0 0 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--asphalt);
+      color: var(--volt);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-family: "Bricolage Grotesque", Inter, sans-serif
+    }
+
+    .nt-txt {
+      font-size: 13.5px;
+      line-height: 1.35
+    }
+
+    .nt-txt small {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 2px
+    }
+
+    @media (max-width:480px) {
+      .nt {
+        left: 10px;
+        right: 10px;
+        max-width: none;
+        bottom: 10px
+      }
+    }
+
+    /* RESPONSIVO */
+    @media (max-width:860px) {
+
+      .duo,
+      .modules,
+      .testis {
+        grid-template-columns: 1fr
+      }
+
+      .duo,
+      .testis {
+        grid-template-columns: 1fr
+      }
+
+      .modules {
+        display: flex;
+        gap: 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        padding: 4px 4px 12px;
+        scrollbar-width: thin
+      }
+
+      .module {
+        flex: 0 0 82%;
+        max-width: 300px;
+        scroll-snap-align: center
+      }
+
+      .pricing {
+        grid-template-columns: 1fr
+      }
+
+      .plan.featured {
+        order: -1;
+        transform: none
+      }
+
+      .g-box,
+      .author {
+        flex-direction: column;
+        text-align: center
+      }
+
+      section {
+        padding: 56px 0
+      }
+    }
+
+    /* PURCHASE TOAST (MOBILE-FIRST) */
+    .purchase-toast {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      z-index: 999;
+      max-width: 360px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--panel);
+      color: #fff;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--volt);
+      border-radius: var(--radius);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, .42);
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity .35s ease, transform .35s ease;
+    }
+
+    .purchase-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .purchase-toast__icon {
+      flex: 0 0 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: rgba(212, 255, 59, .14);
+      border: 1px solid rgba(212, 255, 59, .35);
+      color: var(--volt);
+      display: grid;
+      place-items: center;
+    }
+
+    .purchase-toast__body {
+      flex: 1;
+      min-width: 0;
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .purchase-toast__title {
+      font-weight: 700;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .purchase-toast__title span {
+      color: var(--volt);
+    }
+
+    .purchase-toast__meta {
+      color: var(--muted-dark);
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    .purchase-toast__close {
+      flex: 0 0 auto;
+      background: transparent;
+      border: 0;
+      color: var(--muted-dark);
+      font-size: 18px;
+      line-height: 1;
+      padding: 4px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    .purchase-toast__close:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, .08);
+    }
+
+    @media (min-width:640px) {
+      .purchase-toast {
+        left: 20px;
+        right: auto;
+        bottom: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      .purchase-toast {
+        transition: opacity .2s ease;
+        transform: none
+      }
+    }
+
+    /* DEPOIMENTOS (MOBILE-FIRST) */
+    .testimonials {
+      background: var(--cream)
+    }
+
+    .testimonials-grid {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 4px 14px;
+      scrollbar-width: thin;
+    }
+
+    .testimonial-card {
+      flex: 0 0 76%;
+      max-width: 290px;
+      scroll-snap-align: center;
+      background: var(--paper);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(17, 24, 31, .08);
+      box-shadow: var(--shadow);
+    }
+
+    .testimonial-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    @media (min-width:768px) {
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        overflow-x: visible;
+        padding: 0;
+      }
+
+      .testimonial-card {
+        flex: none;
+        max-width: none;
+      }
+    }
+
+    @media (min-width:1024px) {
+      .testimonials-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 14px;
+      }
+    }
+    /* STICKY CTA */
+    .sticky-cta-bar{
+      position:fixed;
+      bottom:0;
+      left:0;
+      right:0;
+      z-index:998;
+      background:rgba(13,18,23,.92);
+      padding:10px;
+      padding-bottom:calc(10px + env(safe-area-inset-bottom));
+      box-shadow:0 -8px 24px rgba(0,0,0,.35);
+      display:flex;
+      justify-content:center;
+      opacity:0;
+      transform:translateY(100%);
+      pointer-events:none;
+      transition:opacity .25s ease,transform .25s ease;
+    }
+    .sticky-cta-bar.is-visible{
+      opacity:1;
+      transform:translateY(0);
+      pointer-events:auto;
+    }
+    .sticky-cta-btn{
+      width:100%;
+      max-width:480px;
+      min-height:52px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      background:var(--volt);
+      color:var(--ink,#0d1217);
+      font-family:inherit;
+      font-weight:800;
+      font-size:15px;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+      border:0;
+      border-radius:999px;
+      cursor:pointer;
+      padding:12px 20px;
+      text-decoration:none;
+    }
+    body.sticky-cta-on #nt,
+    body.sticky-cta-on .purchase-toast{
+      bottom:calc(82px + env(safe-area-inset-bottom)) !important;
+      z-index:999 !important;
+      transition:bottom .25s ease,opacity .35s ease,transform .35s ease;
+    }
+  </style>
+  <!-- Meta Pixel Code — Scooter (1812656863170589) -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1812656863170589');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1812656863170589&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+
+<body>
+
+  <!-- ============ BARRA FIXA COM CRONÔMETRO ============ -->
+  <div class="topbar" id="topbar">
+    <span class="tb-msg">⚡ Os descontos desta página expiram em</span>
+    <span class="tb-clock" id="tb-clock">05:00</span>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero center">
+    <div class="wrap">
+      <span class="eyebrow">⚡ O sintoma diz qual é a peça</span>
+      <h1>Pare de Trocar Peça <span class="hl">no Chute</span>: Ache o Defeito da Scooter Elétrica Antes de Comprar a
+        Peça</h1>
+      <p class="sub">Os <strong>mais de 200 diagnósticos de bicicleta, patinete e scooter elétrica</strong> levam você
+        do sintoma até a peça certa, mesmo que você nunca tenha pegado num multímetro.</p>
+
+      <!-- ============ VSL ============
+         Autoplay sem som + aviso "clique para ouvir" (ao clicar, volta ao início com som).
+         Arquivos: vsl.mp4 e vsl-capa.jpg, na mesma pasta da página. -->
+      <div class="vsl" id="vsl">
+        <video id="vsl-video" src="vsl.mp4" poster="vsl-capa.jpg" autoplay muted playsinline preload="auto"
+          aria-label="Vídeo de apresentação dos +200 Diagnósticos"></video>
+        <button class="unmute" id="vsl-unmute" type="button" aria-label="Ativar o som do vídeo">
+          <span class="bubble">🔊 Seu vídeo já começou<small>Clique para ouvir</small></span>
+        </button>
+        <div class="vprog"><i id="vsl-prog"></i></div>
+        <div class="empty">
+          <div>[Vídeo não encontrado: salve como <b>vsl.mp4</b> nesta pasta]</div>
+        </div>
+      </div>
+
+      <a href="#oferta" class="cta">Quero os +200 diagnósticos ⚡</a>
+      <p class="microcopy">A partir de R$ 10,00 · Acesso imediato · Garantia de 7 dias</p>
+      <p class="proof-line"><span class="stars">★★★★★</span> Acesse pelo celular, computador ou tablet</p>
+    </div>
+  </header>
+
+  <!-- ============ PROBLEMA x SOLUÇÃO ============ -->
+  <section>
+    <div class="wrap duo">
+      <div class="card pain">
+        <h3>O erro que faz a scooter continuar parada</h3>
+        <ul class="list">
+          <li><span class="ico x">✕</span>Começar pela peça: "deve ser o módulo", compra, troca, e o defeito continua
+          </li>
+          <li><span class="ico x">✕</span>Muita scooter "com módulo queimado" é um conector solto, o sensor do freio
+            cortando o motor ou um acelerador com mau contato</li>
+          <li><span class="ico x">✕</span>Os vídeos na internet são soltos, muitos em inglês, e pulam justamente a parte
+            de achar o defeito</li>
+          <li><span class="ico x">✕</span>Mecânico de moto abre o deck, vê bateria de lítio e módulo, e devolve o
+            cliente</li>
+        </ul>
+      </div>
+      <div class="card fix">
+        <h3>O jeito certo: começar pelo sintoma</h3>
+        <p class="lead">Cada sintoma tem uma ordem de testes. Seguindo a ordem, o defeito aparece antes de você gastar
+          com peça.</p>
+        <ul class="list">
+          <li><span class="ico ok">✓</span><span><b>Sintoma:</b> "não liga", "liga mas não acelera", "não carrega",
+              código no display: cada um tem sua ficha</span></li>
+          <li><span class="ico ok">✓</span><span><b>Teste:</b> o que verificar, em que ordem, e o que cada resultado
+              indica</span></li>
+          <li><span class="ico ok">✓</span><span><b>Reparo:</b> só depois de achar a causa você compra e troca a peça
+              certa</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MÓDULOS ============ -->
+  <section class="dark center">
+    <div class="wrap">
+      <!-- CONFIRMAR: os 4 blocos abaixo descrevem o +200 Diagnósticos com base no mockup. Ajuste se o conteúdo do PDF for diferente. -->
+      <h2 class="section-title">+200 Diagnósticos: três portas para a resposta certa</h2>
+      <p class="section-sub">Um manual de bancada para consultar com a scooter na sua frente. Escolha a porta de entrada
+        e vá direto para a ficha.</p>
+      <div class="modules">
+        <div class="module">
+          <div class="n">01</div>
+          <h3>Pelo sintoma</h3>
+          <p>O que o equipamento está fazendo: não liga, liga mas não acelera, desliga sozinho, não carrega. Cada
+            sintoma leva à sua ficha.</p>
+        </div>
+        <div class="module">
+          <div class="n">02</div>
+          <h3>Pelo código do display</h3>
+          <p>O painel mostrou um código de erro? Procure pelo código e veja o que ele indica e o que testar primeiro.
+          </p>
+        </div>
+        <div class="module">
+          <div class="n">03</div>
+          <h3>Pelo equipamento</h3>
+          <p>Bicicleta, patinete ou scooter elétrica: os defeitos organizados por tipo de equipamento.</p>
+        </div>
+        <div class="module">
+          <div class="n">04</div>
+          <h3>Fichas com esquema de testes</h3>
+          <p>Em cada ficha: o que pode ser, como testar, em que ordem, o resultado de cada teste e dicas técnicas de
+            bancada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VEJA POR DENTRO ============
+     Vídeo real do PDF (gravação de tela). Arquivo: veja-por-dentro.mp4 + capa veja-por-dentro-capa.jpg, na mesma pasta da página.
+     Só começa a carregar quando a seção aparece na tela, para não pesar no carregamento da VSL. -->
+  <section class="inside">
+    <div class="wrap">
+      <div class="in-grid">
+        <div class="in-phone">
+          <video id="inside-video" poster="veja-por-dentro-capa.jpg" muted loop playsinline preload="none"
+            aria-label="Páginas reais do +200 Diagnósticos passando na tela do celular">
+            <source data-src="veja-por-dentro.mp4" type="video/mp4">
+          </video>
+          <span class="in-live">● Gravado na tela do celular</span>
+        </div>
+        <div class="in-text">
+          <span class="eyebrow dark-eyebrow">👀 Veja por dentro</span>
+          <h2 class="section-title">Não é PDF raso. É ficha de bancada, página por página.</h2>
+          <p class="in-lead">Esse vídeo é o material de verdade, rolando na tela de um celular. Cada ficha começa pelo
+            que o equipamento está fazendo e termina no que você mede e no que fazer em seguida.</p>
+          <ul class="list">
+            <li><span class="ico ok">✓</span><span><b>"Não liga: por onde começar"</b>: a ordem dos testes antes de
+                pensar em módulo</span></li>
+            <li><span class="ico ok">✓</span><span><b>"Liga, o painel acende, mas ela não acelera"</b>: o que verificar
+                primeiro</span></li>
+            <li><span class="ico ok">✓</span><span><b>"60 segundos no acelerador antes de falar em motor
+                  queimado"</b></span></li>
+            <li><span class="ico ok">✓</span><span><b>"Seu multímetro em uma página"</b>: as 3 medições que você mais
+                vai usar</span></li>
+            <li><span class="ico ok">✓</span><span><b>"A função do fio não está na cor dele"</b>: por que medir antes de
+                ligar qualquer conector</span></li>
+          </ul>
+          <a href="#oferta" class="cta">Quero as fichas completas ⚡</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS: seção removida da versão publicada até existirem depoimentos reais -->
+
+  <!-- ============ OFERTA ============ -->
+  <section class="testimonials light center">
+    <div class="wrap">
+      <h2 class="section-title">Quem já comprou e aprovou</h2>
+      <p class="section-sub">Veja o retorno de quem já está usando o material no dia a dia.</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <img src="depoimentos/depoimento-1.jpg" alt="Depoimento de cliente Sull Scooter no WhatsApp" loading="lazy">
+        </div>
+        <div class="testimonial-card">
+          <img src="depoimentos/depoimento-2.png" alt="Depoimento de cliente NEXT Scooter no WhatsApp" loading="lazy">
+        </div>
+        <div class="testimonial-card">
+          <img src="depoimentos/depoimento-3.jpg" alt="Depoimento de cliente Fernando no WhatsApp" loading="lazy">
+        </div>
+        <div class="testimonial-card">
+          <img src="depoimentos/depoimento-4.png" alt="Depoimento de cliente Juliano no WhatsApp" loading="lazy">
+        </div>
+        <div class="testimonial-card">
+          <img src="depoimentos/depoimento-5.png" alt="Depoimento de cliente Osvaldo no WhatsApp" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="oferta" class="dark center">
+    <div class="wrap">
+      <h2 class="section-title">Escolha seu plano</h2>
+      <p class="section-sub">Pagamento único. Sem mensalidade. Acesso imediato no seu e-mail.</p>
+      <div class="hero-mockup">
+        <img src="mockup-120-diagnosticos.webp" width="900" height="900" loading="lazy"
+          alt="Manual +200 Diagnósticos de bicicleta, patinete e scooter elétrica, aberto e no celular, com os 5 bônus">
+      </div>
+      <div class="pricing">
+
+        <div class="plan">
+          <div class="label">Plano Básico</div>
+          <h3>+200 Diagnósticos</h3>
+          <p class="desc">Só o manual principal</p>
+          <ul class="mini">
+            <li>Mais de 200 diagnósticos de bicicleta, patinete e scooter</li>
+            <li>Busca pelo sintoma, código do display e equipamento</li>
+            <li class="no">Regras de Ouro da Segurança</li>
+            <li class="no">Scripts dos Primeiros Clientes</li>
+            <li class="no">Calculadora de Preço do Serviço</li>
+            <li class="no">Ordem de Serviço e Garantia</li>
+            <li class="no">Glossário do Técnico</li>
+          </ul>
+          <div class="price">R$ 10,00</div>
+          <!-- Roleta desligada por enquanto: para religar, devolva o atributo data-roleta neste link -->
+          <a href="https://pay.cakto.com.br/dsh8sf9_1484334" class="cta small" data-ic-valor="10.00"
+            data-ic-plano="Plano Básico">Quero o básico</a>
+        </div>
+
+        <!-- CONFIRMAR: valor do Plano Completo (R$ 29,90 foi mantido da página anterior; a roleta e o pop-up calculam os descontos sobre ele) -->
+        <div class="plan featured">
+          <span class="badge">⚡ Mais escolhido</span>
+          <div class="label">Plano Completo</div>
+          <h3>+200 Diagnósticos<br>+ 5 Bônus</h3>
+          <p class="desc">O manual e tudo para começar a atender clientes</p>
+          <ul class="mini">
+            <li>Mais de 200 diagnósticos de bicicleta, patinete e scooter</li>
+            <li>Busca pelo sintoma, código do display e equipamento</li>
+            <li><span class="bonus-tag">Bônus 1</span>Regras de Ouro da Segurança</li>
+            <li><span class="bonus-tag">Bônus 2</span>Scripts dos Primeiros Clientes</li>
+            <li><span class="bonus-tag">Bônus 3</span>Calculadora de Preço do Serviço</li>
+            <li><span class="bonus-tag">Bônus 4</span>Ordem de Serviço e Termo de Garantia</li>
+            <li><span class="bonus-tag">Bônus 5</span>Glossário do Técnico</li>
+          </ul>
+          <p class="old">De <s>R$ 97,00</s> por apenas</p>
+          <div class="price">R$ 29,90</div>
+          <a href="https://pay.cakto.com.br/9g99yw7_1484508" class="cta" data-ic-valor="29.90"
+            data-ic-plano="Plano Completo">Quero o plano completo</a>
+          <p class="secure">🔒 Pagamento 100% seguro</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GARANTIA ============ -->
+  <section class="guarantee center">
+    <div class="wrap">
+      <h2>Comece a consertar scooters ainda este mês</h2>
+      <div class="g-box">
+        <div class="seal">
+          <div><b>7</b><small>dias de garantia incondicional</small></div>
+        </div>
+        <div>
+          <h3>Garantia Incondicional de 7 Dias</h3>
+          <p>Você tem 7 dias inteiros pra acessar os mais de 200 diagnósticos, testar na bancada e ver se é pra você. Se
+            por qualquer motivo não gostar, é só pedir o reembolso e devolvemos 100% do seu dinheiro. Sem perguntas e
+            sem burocracia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AUTOR ============ -->
+  <!-- Só acrescente anos de experiência ou número de consertos se forem verdadeiros. -->
+  <section class="author-sec center">
+    <div class="wrap">
+      <h2 class="section-title">Quem criou o método?</h2>
+      <br>
+      <div class="author">
+        <img class="author-photo" src="autor.webp" width="400" height="400"
+          alt="Luis Roberto, técnico de bancada, na oficina">
+        <div>
+          <h3>Luis Roberto</h3>
+          <p class="author-role">Técnico de bancada em bicicleta, patinete e scooter elétrica</p>
+          <p>Na bancada, a cena se repete: a scooter chega depois que alguém já trocou o módulo, às vezes o acelerador
+            também, e ela continua parada. Quase sempre o problema era outro, e bastava medir antes de comprar.</p>
+          <p>Foi daí que nasceu o Sintoma → Teste → Reparo: começar pelo que o equipamento está fazendo, testar na ordem
+            certa e só depois trocar a peça. Os +200 Diagnósticos são esse método no papel, ficha por ficha, para você
+            usar com a scooter na sua frente, mesmo que nunca tenha mexido com elétrica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="center">
+    <div class="wrap">
+      <h2 class="section-title" style="margin-bottom:32px">Perguntas Frequentes</h2>
+      <div class="faq">
+        <!-- FAQ SAMURAI: perguntas escritas a partir da situação real de quem chega na página.
+           Cada resposta leva a uma ficha que aparece no vídeo "Veja por dentro".
+           Não são depoimentos: nenhuma delas diz que alguém comprou e teve resultado. -->
+        <details open>
+          <summary>Já troquei o módulo e a scooter continua sem andar. Ainda dá pra resolver?</summary>
+          <p>Esse é o caso mais comum, e é por isso que as fichas começam pelo sintoma e não pela peça. Abra a ficha
+            "Liga, o painel acende, mas ela não acelera" ou "A bateria está boa, troquei tudo e continua morta" e siga
+            os testes na ordem: muitas vezes o defeito está num conector, no sensor do freio ou no acelerador, e não na
+            peça que você trocou.</p>
+        </details>
+        <details>
+          <summary>Minha scooter é importada, sem marca e sem esquema. Vai ter ficha pra ela?</summary>
+          <p>Sim. O material tem uma parte inteira para equipamento sem manual e sem esquema, porque os testes partem do
+            que todo modelo tem: bateria, módulo, motor, acelerador, sensores e display. Você mede o que existe, em vez
+            de depender de um esquema que a fábrica nunca publicou.</p>
+        </details>
+        <details>
+          <summary>Apareceu um código de erro no display. Como eu acho o que ele significa?</summary>
+          <p>Use a porta de entrada "Pelo código do display" e vá na ficha "Erro no display: por onde começar". Ela
+            mostra o que o código indica e qual teste fazer primeiro.</p>
+        </details>
+        <details>
+          <summary>Nunca peguei num multímetro. Vou travar logo no começo?</summary>
+          <p>Não. A ficha "Seu multímetro em uma página" mostra as 3 medições que você mais vai usar (tensão,
+            continuidade e resistência) e onde encostar as pontas. As outras fichas dizem qual dessas medições fazer em
+            cada teste.</p>
+        </details>
+        <details>
+          <summary>Sou mecânico de moto. Isso vai além do que eu já sei?</summary>
+          <p>Freio, roda e suspensão você já domina. As fichas cobrem justamente a parte elétrica: bateria de lítio,
+            BMS, módulo, motor de cubo, sensores Hall e acelerador, sempre na ordem de teste.</p>
+        </details>
+
+        <!-- MODELO DE PERGUNTA SAMURAI COM DEPOIMENTO REAL (use só com mensagem real de comprador, com autorização):
+      <details>
+        <summary>"Achei o defeito na primeira ficha: era o sensor do freio travado. Isso é comum?" (Nome, Cidade/UF)</summary>
+        <p>É um dos defeitos mais comuns em "liga mas não acelera". Por isso ele é o primeiro teste dessa ficha...</p>
+      </details>
+      -->
+
+        <details>
+          <summary>Funciona pra quem nunca mexeu com elétrica?</summary>
+          <p>Sim. Você não precisa saber eletrônica: procura o sintoma, segue a ficha e faz os testes na ordem indicada.
+            O Glossário do Técnico (bônus do Plano Completo) explica cada termo em uma linha.</p>
+        </details>
+        <details>
+          <summary>Serve pra bicicleta, patinete e scooter?</summary>
+          <p>Sim. Os mais de 200 diagnósticos cobrem bicicleta, patinete e scooter elétrica, com base nas partes que
+            quase todos os modelos têm: bateria, controlador (módulo), motor, acelerador, sensores e display. Cores de
+            fio e conectores mudam de modelo para modelo, por isso confira sempre o manual do seu equipamento.</p>
+        </details>
+        <details>
+          <summary>Preciso de ferramenta cara pra começar?</summary>
+          <p>Não. Para a maioria dos testes você precisa de um multímetro simples e ferramentas manuais básicas.</p>
+        </details>
+        <details>
+          <summary>Como eu recebo o material?</summary>
+          <p>Logo após a confirmação do pagamento, você recebe o acesso no seu e-mail. Pode ler pelo celular, computador
+            ou tablet, quantas vezes quiser.</p>
+        </details>
+        <details>
+          <summary>E se eu comprar e não gostar?</summary>
+          <p>Você tem 7 dias de garantia incondicional. Se não gostar por qualquer motivo, é só pedir o reembolso e
+            devolvemos 100% do valor.</p>
+        </details>
+      </div>
+
+      <div class="safety">
+        <span style="font-size:22px">⚠️</span>
+        <div><b>Importante sobre segurança</b>Baterias de lítio armazenam muita energia. Siga sempre as orientações de
+          segurança do manual e, em caso de bateria estufada, vazando ou aquecendo, não tente abrir: procure descarte
+          adequado.</div>
+      </div>
+
+      <br><br>
+      <a href="#oferta" class="cta">Quero começar agora ⚡</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 +200 Diagnósticos · Todos os direitos reservados<br>
+    <a href="#">Termos de uso</a> · <a href="#">Política de privacidade</a>
+  </footer>
+
+  <!-- ============ ROLETA DE PRÊMIOS (abre ao clicar no plano básico) ============ -->
+  <div class="rl-overlay" id="roleta" role="dialog" aria-modal="true" aria-labelledby="rl-title">
+    <div class="rl-box" id="rl-box">
+      <button class="rl-close" id="rl-close" aria-label="Fechar">×</button>
+
+      <div class="rl-play">
+        <div class="rl-kicker">🎁 Espera! Você ganhou 1 giro</div>
+        <h3 id="rl-title">Roleta de Prêmios +200 Diagnósticos</h3>
+        <p class="rl-txt">Antes de levar só o básico, gire a roleta e veja que desconto você ganha no <b>Plano
+            Completo</b>.</p>
+      </div>
+
+      <div class="rl-result">
+        <div class="rl-kicker">🎉 Parabéns, você foi premiado!</div>
+        <div class="rl-prize">50% OFF</div>
+        <p class="rl-txt" style="margin-bottom:0">no <b>Plano Completo</b> com os 5 bônus</p>
+        <div class="rl-compare">
+          <div class="rl-row">
+            <span>Plano Básico<br><small style="color:var(--muted)">só os +200 diagnósticos</small></span>
+
+            <span class="p">R$ 10,00</span>
+          </div>
+          <div class="rl-row best">
+            <span><b>Plano Completo</b><br><small>+200 diagnósticos + 5 bônus</small></span>
+            <span class="p green"><s>R$ 29,90</s>R$ 14,90</span>
+          </div>
+          <div class="rl-diff">Por só <b>R$ 4,90 a mais</b> você leva tudo.</div>
+        </div>
+        <!-- Trocar pelo link do checkout com o cupom de 50% aplicado -->
+        <a href="#CHECKOUT_COMPLETO_50OFF" class="cta rl-btn">Resgatar meu prêmio</a><br>
+        <a href="https://pay.cakto.com.br/dsh8sf9_1484334" class="rl-decline" data-ic-valor="10.00"
+          data-ic-plano="Plano Básico">Não, quero só o básico por R$ 10,00</a>
+      </div>
+
+      <div class="rl-stage" id="rl-stage">
+        <div class="rl-ring" id="rl-ring"></div>
+        <div class="rl-pointer"></div>
+        <div class="rl-wheel" id="rl-wheel"></div>
+        <div class="rl-hub">⚡</div>
+      </div>
+
+      <div class="rl-play">
+        <button class="cta rl-btn" id="rl-spin">Girar a roleta</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Fatias da roleta. "win: true" marca onde ela sempre para (o maior prêmio da roleta).
+      var SLICES = [
+        { label: '5% OFF', bg: '#1a242e', fg: '#fff' },
+        { label: '15% OFF', bg: '#d4ff3b', fg: '#0b0f12' },
+        { label: '10% OFF', bg: '#1a242e', fg: '#fff' },
+        { label: '50% OFF', bg: '#e0413b', fg: '#fff', win: true },
+        { label: '20% OFF', bg: '#1a242e', fg: '#fff' },
+        { label: '25% OFF', bg: '#d4ff3b', fg: '#0b0f12' },
+        { label: 'Tente de novo', bg: '#1a242e', fg: '#9fb0bf' },
+        { label: '30% OFF', bg: '#d4ff3b', fg: '#0b0f12' }
+      ];
+      var KEY = 'scooterpro_roleta_premio';
+
+      var overlay = document.getElementById('roleta');
+      var box = document.getElementById('rl-box');
+      var wheel = document.getElementById('rl-wheel');
+      var ring = document.getElementById('rl-ring');
+      var stage = document.getElementById('rl-stage');
+      var spinBtn = document.getElementById('rl-spin');
+
+      // Desenha a roleta em SVG
+      var n = SLICES.length, step = 360 / n, c = 160, r = 156;
+      function pt(deg, rad) { var a = deg * Math.PI / 180; return [c + rad * Math.sin(a), c - rad * Math.cos(a)]; }
+      var svg = '<svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">';
+      SLICES.forEach(function (s, i) {
+        var a0 = i * step, a1 = a0 + step, p0 = pt(a0, r), p1 = pt(a1, r), mid = a0 + step / 2;
+        svg += '<path d="M' + c + ',' + c + ' L' + p0 + ' A' + r + ',' + r + ' 0 0,1 ' + p1 + ' Z" fill="' + s.bg + '" stroke="#0b0f12" stroke-width="2"/>';
+        var words = s.label.split(' ');
+        svg += '<g transform="rotate(' + mid + ' ' + c + ' ' + c + ')">';
+        words.forEach(function (w, k) {
+          svg += '<text x="' + c + '" y="' + (c - 112 + k * 18) + '" text-anchor="middle" fill="' + s.fg + '" font-family="Bricolage Grotesque, Inter, sans-serif" font-weight="800" font-size="' + (s.win ? 19 : 15) + '">' + w + '</text>';
+        });
+        svg += '</g>';
+      });
+      svg += '<circle cx="160" cy="160" r="156" fill="none" stroke="#d4ff3b" stroke-width="3"/></svg>';
+      wheel.innerHTML = svg;
+
+      // Lâmpadas em volta (estilo cassino)
+      for (var b = 0; b < 20; b++) {
+        var bulb = document.createElement('span');
+        bulb.className = 'rl-bulb';
+        var ang = b * 18 * Math.PI / 180;
+        bulb.style.left = (50 + 52.5 * Math.sin(ang)) + '%';
+        bulb.style.top = (50 - 52.5 * Math.cos(ang)) + '%';
+        stage.insertBefore(bulb, wheel);
+      }
+
+      var winIndex = SLICES.findIndex(function (s) { return s.win; });
+      var spun = false;
+
+      function showWon() { box.classList.add('won'); }
+
+      function open() {
+        overlay.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        var already = false;
+        try { already = localStorage.getItem(KEY) === '50'; } catch (e) { }
+        if (already) {
+          // Já girou antes: a roleta fica parada no prêmio e não gira de novo
+          wheel.style.transition = 'none';
+          wheel.style.transform = 'rotate(' + (360 - (winIndex * step + step / 2)) + 'deg)';
+          spun = true;
+          showWon();
+        }
+      }
+      function close() {
+        overlay.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      function spin() {
+        if (spun) return;
+        spun = true;
+        spinBtn.disabled = true;
+        stage.classList.add('spinning');
+        var center = winIndex * step + step / 2;
+        var jitter = (Math.random() - 0.5) * step * 0.5; // para não parar sempre no meio exato
+        var target = 360 * 7 + (360 - center) + jitter;
+        wheel.style.transform = 'rotate(' + target + 'deg)';
+      }
+
+      wheel.addEventListener('transitionend', function () {
+        if (!spun || box.classList.contains('won')) return;
+        stage.classList.remove('spinning');
+        try { localStorage.setItem(KEY, '50'); } catch (e) { }
+        confetti();
+        setTimeout(showWon, 500);
+      });
+
+      document.querySelectorAll('[data-roleta]').forEach(function (el) {
+        el.addEventListener('click', function (e) {
+          // Se o cronômetro da oferta já zerou, o botão vai direto pro checkout do básico
+          if (window.oferta && window.oferta.expirada()) return;
+          e.preventDefault(); open();
+        });
+      });
+      window.roleta = { open: open, ganhou: function () { return box.classList.contains('won'); } };
+      spinBtn.addEventListener('click', spin);
+      document.getElementById('rl-close').addEventListener('click', close);
+      overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+
+      function confetti() {
+        var cv = document.createElement('canvas');
+        cv.className = 'rl-confetti';
+        cv.width = innerWidth; cv.height = innerHeight;
+        document.body.appendChild(cv);
+        var ctx = cv.getContext('2d'), colors = ['#d4ff3b', '#2ad4f0', '#e0413b', '#ffc83d', '#ffffff'], parts = [];
+        for (var i = 0; i < 160; i++) {
+          parts.push({
+            x: cv.width / 2, y: cv.height / 2.4, vx: (Math.random() - .5) * 16, vy: Math.random() * -14 - 4,
+            s: Math.random() * 6 + 4, c: colors[i % colors.length], r: Math.random() * 6, vr: (Math.random() - .5) * .3
+          });
+        }
+        var t = 0;
+        (function frame() {
+          ctx.clearRect(0, 0, cv.width, cv.height);
+          parts.forEach(function (p) {
+            p.vy += .35; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+            ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r);
+            ctx.fillStyle = p.c; ctx.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); ctx.restore();
+          });
+          if (++t < 150) requestAnimationFrame(frame); else cv.remove();
+        })();
+      }
+    })();
+  </script>
+
+  <!-- POP-UP DE SAÍDA removido -->
+
+  <!-- ============ NOTIFICAÇÃO DE COMPRA ============ -->
+  <div class="nt" id="nt" aria-live="polite">
+    <div class="nt-ico" id="nt-ico">✓</div>
+    <div class="nt-txt" id="nt-txt"></div>
+  </div>
+
+  <script>
+    /* ---------- CRONÔMETRO DA OFERTA (5 min por visitante) ----------
+       Conta a partir da primeira visita e não reinicia ao recarregar a página.
+       Quando zera, a roleta e o pop-up de saída deixam de aparecer. */
+    (function () {
+      var DURACAO = 5 * 60 * 1000, KEY = 'scooterpro_oferta_inicio';
+      var inicio = Date.now();
+      try {
+        var salvo = parseInt(localStorage.getItem(KEY), 10);
+        if (salvo) inicio = salvo; else localStorage.setItem(KEY, inicio);
+      } catch (e) { }
+      var fim = inicio + DURACAO;
+      var bar = document.getElementById('topbar');
+      var msg = bar.querySelector('.tb-msg');
+
+      function restante() { return Math.max(0, fim - Date.now()); }
+      function fmt(ms) { var s = Math.ceil(ms / 1000); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+
+      function tick() {
+        var ms = restante(), txt = fmt(ms);
+        document.getElementById('tb-clock').textContent = txt;
+        document.querySelectorAll('.ex-clock').forEach(function (el) { el.textContent = txt; });
+        bar.classList.toggle('urgent', ms > 0 && ms <= 60000);
+        if (ms <= 0) {
+          bar.classList.add('ended');
+          msg.textContent = 'Oferta encerrada. Os descontos desta página não estão mais disponíveis.';
+          clearInterval(timer);
+        }
+      }
+      var timer = setInterval(tick, 250);
+      tick();
+      window.oferta = { expirada: function () { return restante() <= 0; } };
+    })();
+
+    /* POP-UP DE SAÍDA removido */
+
+    /* ---------- NOTIFICAÇÕES DE COMPRA ----------
+       Mostra só compras REAIS. Sem dados, nada aparece.
+    
+       OPÇÃO A (mais fácil): Google Planilhas
+         1. Crie uma planilha com as colunas, na linha 1: nome | cidade | plano | data
+            (data no formato 16/12/2026 14:03 ou 2026-12-16T14:03:00-03:00)
+         2. No Make ou Zapier: "quando houver venda aprovada na Hotmart/Kiwify" -> "adicionar linha na planilha".
+         3. Na planilha: Arquivo > Compartilhar > Publicar na Web > escolha a aba > formato CSV > Publicar.
+         4. Cole o link gerado (termina em output=csv) em VENDAS_URL abaixo.
+       OPÇÃO B: um arquivo vendas-recentes.json na mesma pasta, no formato
+         [ { "nome": "Carlos", "cidade": "Recife/PE", "plano": "Plano Completo", "data": "2026-12-16T14:03:00-03:00" } ]
+    
+       Cada venda aparece uma vez por visita, da mais recente para a mais antiga, com o tempo real ("há 2 horas").
+       A página mostra só o primeiro nome. Avise na sua política de privacidade que o primeiro nome e a cidade
+       podem aparecer, ou peça autorização ao comprador. */
+    (function () {
+      var VENDAS_URL = 'vendas-recentes.json';   // ou o link CSV publicado do Google Planilhas
+      var ATRASO_INICIAL = 1000; // espera antes da primeira notificação (ms)
+      var INTERVALO = 1000;   // pausa entre uma notificação e outra (ms)
+      var EXIBICAO = 4000;    // tempo que cada notificação fica na tela (ms)
+      var MAX_HORAS = 48;     // ignora vendas mais antigas que isso
+
+      var el = document.getElementById('nt'), txt = document.getElementById('nt-txt'), ico = document.getElementById('nt-ico');
+
+      function quando(iso) {
+        var min = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+        if (min < 1) return 'agora mesmo';
+        if (min < 60) return 'há ' + min + ' min';
+        var h = Math.round(min / 60);
+        return 'há ' + h + (h === 1 ? ' hora' : ' horas');
+      }
+      function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+      // Lê CSV simples (Google Planilhas publicado): primeira linha = cabeçalho
+      function lerCSV(texto) {
+        var linhas = texto.replace(/\r/g, '').split('\n').filter(function (l) { return l.trim(); });
+        if (linhas.length < 2) return [];
+        function campos(l) {
+          var out = [], cur = '', q = false;
+          for (var i = 0; i < l.length; i++) {
+            var ch = l[i];
+            if (ch === '"') { if (q && l[i + 1] === '"') { cur += '"'; i++; } else q = !q; }
+            else if (ch === ',' && !q) { out.push(cur); cur = ''; }
+            else cur += ch;
+          }
+          out.push(cur); return out;
+        }
+        var cab = campos(linhas[0]).map(function (h) { return h.trim().toLowerCase(); });
+        return linhas.slice(1).map(function (l) {
+          var c = campos(l), o = {};
+          cab.forEach(function (h, k) { o[h] = (c[k] || '').trim(); });
+          return o;
+        });
+      }
+      // Aceita "2026-12-16T14:03:00-03:00" ou "16/12/2026 14:03(:00)" (hora de Brasília)
+      function lerData(d) {
+        var m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})(?:\s+(\d{1,2}):(\d{2})(?::(\d{2}))?)?/.exec(d || '');
+        if (m) {
+          var iso = m[3] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[1]).slice(-2) + 'T' +
+            ('0' + (m[4] || '0')).slice(-2) + ':' + (m[5] || '00') + ':' + (m[6] || '00') + '-03:00';
+          return new Date(iso).getTime();
+        }
+        return new Date(d).getTime();
+      }
+
+      function iniciar(vendas) {
+        vendas = (vendas || []).filter(function (v) {
+          if (!v || !v.nome || !v.data) return false;
+          v._t = lerData(v.data);
+          var idade = Date.now() - v._t;
+          return idade >= 0 && idade < MAX_HORAS * 3600000;
+        }).sort(function (a, b) { return b._t - a._t; });
+        if (!vendas.length) return;
+        var i = 0;
+        function proxima() {
+          if (i >= vendas.length) return;            // cada venda aparece uma vez só
+          var v = vendas[i++];
+          var nome = esc(String(v.nome).split(' ')[0]);
+          ico.textContent = nome.charAt(0).toUpperCase();
+          txt.innerHTML = '<b>' + nome + '</b>' + (v.cidade ? ' de ' + esc(v.cidade) : '') +
+            ' comprou o <b>' + esc(v.plano || '+200 Diagnósticos') + '</b><small>✓ Compra aprovada · ' + quando(v._t) + '</small>';
+          el.classList.add('show');
+          setTimeout(function () {
+            el.classList.remove('show');
+            setTimeout(proxima, INTERVALO);
+          }, EXIBICAO);
+        }
+        setTimeout(proxima, ATRASO_INICIAL);
+      }
+
+      fetch(VENDAS_URL, { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.text() : ''; })
+        .then(function (t) {
+          t = (t || '').trim();
+          if (!t) return [];
+          if (t.charAt(0) === '[') { try { return JSON.parse(t); } catch (e) { return []; } }
+          return lerCSV(t);
+        })
+        .then(iniciar)
+        .catch(function () { });
+      window.iniciarNotificacoes = iniciar;
+    })();
+
+    /* ---------- PIXEL: início de compra (InitiateCheckout) ----------
+       Dispara no clique de qualquer link com data-ic-valor. A compra (Purchase) é medida no checkout da Cakto, não aqui. */
+    (function () {
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[data-ic-valor]');
+        if (!a || typeof fbq !== 'function') return;
+        fbq('track', 'InitiateCheckout', {
+          value: parseFloat(a.getAttribute('data-ic-valor')),
+          currency: 'BRL',
+          content_name: a.getAttribute('data-ic-plano')
+        });
+      }, true);
+    })();
+
+    /* ---------- VEJA POR DENTRO: carrega e toca o vídeo só quando a seção aparece na tela ---------- */
+    (function () {
+      var v = document.getElementById('inside-video');
+      if (!v) return;
+      var carregado = false;
+      function carregar() {
+        if (carregado) return; carregado = true;
+        var s = v.querySelector('source[data-src]');
+        if (s) { s.src = s.getAttribute('data-src'); v.load(); }
+      }
+      function tocar() { var p = v.play(); if (p && p.catch) p.catch(function () { }); }
+      if (!('IntersectionObserver' in window)) { carregar(); tocar(); return; }
+      new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (e) {
+          if (e.isIntersecting) { carregar(); tocar(); } else if (carregado) { v.pause(); }
+        });
+      }, { rootMargin: '200px 0px' }).observe(v);
+    })();
+
+    /* ---------- PLAYER DA VSL ----------
+       1. Ao abrir, tenta tocar com som; se o navegador bloquear, toca sem som com o aviso "clique para ouvir".
+       2. O primeiro toque em qualquer lugar da página (ou no aviso) volta o vídeo para 0:00 e liga o som.
+       3. Depois disso, clicar no vídeo pausa ou continua.
+       4. A barra anda mais rápido no começo e mais devagar no fim (sensação de vídeo curto),
+          mas chega ao fim junto com o vídeo. */
+    (function () {
+      var box = document.getElementById('vsl'), v = document.getElementById('vsl-video');
+      var btn = document.getElementById('vsl-unmute'), bar = document.getElementById('vsl-prog');
+      if (!box || !v) return;
+
+      v.addEventListener('error', function () { box.classList.add('no-video'); });
+      if (v.error) box.classList.add('no-video');
+
+      function tryPlay() { var p = v.play(); if (p && p.catch) p.catch(function () { }); }
+
+      function ativarSom(reiniciar) {
+        if (box.classList.contains('sound')) return;
+        if (reiniciar) v.currentTime = 0;
+        v.muted = false;
+        box.classList.add('sound');
+        tryPlay();
+        tirarEscuta();
+      }
+
+      // 1º: tenta tocar COM som assim que a página abre.
+      //    O navegador só deixa quando a pessoa já costuma ver vídeos no site; na maioria das visitas ele bloqueia.
+      // 2º: se bloquear, toca sem som e mostra o aviso.
+      v.muted = false;
+      var tentativa = v.play();
+      if (tentativa && tentativa.then) {
+        tentativa.then(function () { box.classList.add('sound'); tirarEscuta(); })
+          .catch(function () { v.muted = true; tryPlay(); });
+      }
+
+      // 3º: o primeiro toque, clique ou tecla em QUALQUER lugar da página liga o som e volta o vídeo ao início.
+      //    (Rolar a tela não conta: o navegador não aceita rolagem como permissão para som.)
+      var eventosEscuta = ['pointerdown', 'touchend', 'keydown'];
+      function escuta(e) {
+        if (e.target.closest && e.target.closest('a[href]')) return; // clique em botão de compra segue normal
+        ativarSom(true);
+      }
+      function tirarEscuta() { eventosEscuta.forEach(function (ev) { document.removeEventListener(ev, escuta, true); }); }
+      eventosEscuta.forEach(function (ev) { document.addEventListener(ev, escuta, true); });
+
+      btn.addEventListener('click', function () { ativarSom(true); });
+
+      v.addEventListener('click', function () {
+        if (!box.classList.contains('sound')) return;
+        if (v.paused) tryPlay(); else v.pause();
+      });
+
+      v.addEventListener('timeupdate', function () {
+        if (!v.duration) return;
+        var x = v.currentTime / v.duration;
+        bar.style.width = (Math.pow(x, 0.55) * 100) + '%';
+      });
+
+      // Enquanto está sem som, o vídeo repete o começo para o aviso continuar fazendo sentido
+      v.addEventListener('ended', function () {
+        if (!box.classList.contains('sound')) { v.currentTime = 0; tryPlay(); }
+      });
+    })();
+  </script>
+
+  <div class="purchase-toast" id="purchaseToast" role="status" aria-live="polite" aria-atomic="true">
+    <div class="purchase-toast__icon" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+    </div>
+    <div class="purchase-toast__body">
+      <div class="purchase-toast__title" id="purchaseToastTitle"></div>
+      <div class="purchase-toast__meta" id="purchaseToastMeta"></div>
+    </div>
+    <button type="button" class="purchase-toast__close" id="purchaseToastClose"
+      aria-label="Fechar notificação">&times;</button>
+  </div>
+
+  <script>
+    (function () {
+      var toast = document.getElementById('purchaseToast');
+      var titleEl = document.getElementById('purchaseToastTitle');
+      var metaEl = document.getElementById('purchaseToastMeta');
+      var closeBtn = document.getElementById('purchaseToastClose');
+      if (!toast || !titleEl || !metaEl) return;
+
+      var buyers = [
+        'Osvaldo M.', 'João P.', 'Carlos E.', 'Marcos V.', 'Rafael S.',
+        'Lucas A.', 'Bruno C.', 'Gabriel O.', 'Felipe M.', 'Thiago R.',
+        'Rodrigo L.', 'Juliana M.', 'Fernanda S.', 'Camila R.', 'Patrícia A.'
+      ];
+
+      var lastBuyer = -1;
+      var dismissed = false;
+      var hideTimer = null;
+      var nextTimer = null;
+
+      function pickIndex(len, last) {
+        var idx = Math.floor(Math.random() * len);
+        if (len > 1 && idx === last) idx = (idx + 1) % len;
+        return idx;
+      }
+
+      function showNotification() {
+        if (dismissed) return;
+        lastBuyer = pickIndex(buyers.length, lastBuyer);
+        var mins = Math.floor(Math.random() * 14) + 2; // 2 a 15 minutos
+
+        titleEl.textContent = buyers[lastBuyer];
+        metaEl.textContent = 'Comprou +200 Diagnósticos há ' + mins + ' minutos';
+
+        toast.classList.add('show');
+
+        clearTimeout(hideTimer);
+        hideTimer = setTimeout(function () {
+          toast.classList.remove('show');
+          if (!dismissed) {
+            var delay = 3500 + Math.floor(Math.random() * 3000);
+            nextTimer = setTimeout(showNotification, delay);
+          }
+        }, 5000);
+      }
+
+      closeBtn.addEventListener('click', function () {
+        dismissed = true;
+        clearTimeout(hideTimer);
+        clearTimeout(nextTimer);
+        toast.classList.remove('show');
+      });
+
+      nextTimer = setTimeout(showNotification, 2500);
+    })();
+  </script>
+
+<div class="sticky-cta-bar" id="stickyCtaBar" aria-hidden="true">
+  <a href="https://pay.cakto.com.br/dsh8sf9_1484334" class="sticky-cta-btn" id="stickyCtaBtn">Quero os +200 diagnósticos · R$ 10 👆</a>
+</div>
+
+<script>
+(function(){
+  var bar = document.getElementById('stickyCtaBar');
+  var btn = document.getElementById('stickyCtaBtn');
+  var vsl = document.getElementById('vsl');
+  var oferta = document.getElementById('oferta');
+  if (!bar || !btn || !vsl || !oferta) return;
+
+  var vslPassed = false;
+  var ofertaVisible = false;
+
+  function sync(){
+    var show = vslPassed && !ofertaVisible;
+    bar.classList.toggle('is-visible', show);
+    bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+    document.body.classList.toggle('sticky-cta-on', show);
+  }
+
+  if ('IntersectionObserver' in window){
+    var vslObs = new IntersectionObserver(function(entries){
+      var e = entries[0];
+      vslPassed = !e.isIntersecting && e.boundingClientRect.bottom < 0;
+      sync();
+    }, { threshold: 0 });
+    vslObs.observe(vsl);
+
+    var ofertaObs = new IntersectionObserver(function(entries){
+      ofertaVisible = entries[0].isIntersecting;
+      sync();
+    }, { threshold: 0 });
+    ofertaObs.observe(oferta);
+  }
+})();
+</script>
+
+</body>
+
+</html>
